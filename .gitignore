@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+*.csv
+*.zip
+
+# Node / Build files
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+*.out
+
+# OS/System
+.DS_Store
+Thumbs.db
